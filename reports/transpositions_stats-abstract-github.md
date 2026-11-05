@@ -332,7 +332,7 @@ The correctness distribution for such cases is given in the table:
 | ✔      | ✔      | ✘      | ✔       | ✔       | ✔      | ✔      | ✔      | ✔      | ✘      | ✔       | ✔       |              |          1167 |                   | 86.96%             |
 | ✔      | ✔      | ✘      | ✔       | ✔       | ✔      | ✔      | ✔      | ✔      | ✔      | ✔       | ✔       |              |           175 |                   | 13.04%             |
 
-The Equations EqPred1ab, EqPred1xy, EqPred2ab, EqPred2xy, EqSucc1ab, EqSucc1xy, EqSucc2ab, EqSucc2xy corespond the __birth-birth no switch not nested, death-death no switch not nested, birth-death no switch nested and birth-death no switch not nested cases__.
+The Equations EqPred1ab, EqPred1xy, EqPred2ab, EqPred2xy, EqSucc1ab, EqSucc1xy, EqSucc2ab, EqSucc2xy corespond the __birth-birth no switch not nested, birth-death no switch not nested, birth-death no switch nested and death-death no switch not nested cases__.
 The correctness distribution for such cases is given in the table:
 | EqPred1ab   | EqPred1xy   | EqPred2ab   | EqPred2xy   | EqSucc1ab   | EqSucc1xy   | EqSucc2ab   | EqSucc2xy   |   count (WC) |   count (WOC) | portion, % (WC)   | portion, % (WOC)   |
 |:------------|:------------|:------------|:------------|:------------|:------------|:------------|:------------|-------------:|--------------:|:------------------|:-------------------|
@@ -356,7 +356,7 @@ $$
 a < x < b < y
 $$
 
-<img src="transpositions_stats-abstract.assets/image-3cd726f1d27a.png" width="1200">
+<img src="transpositions_stats-abstract.assets/image-2619e1370c5f.png" width="1200">
 
 ### Birth Death Pairs
 |                          |                                               |
@@ -470,7 +470,7 @@ $$
 a < x < y < b
 $$
 
-<img src="transpositions_stats-abstract.assets/image-ebc81a95f1c0.png" width="1200">
+<img src="transpositions_stats-abstract.assets/image-9f478662e372.png" width="1200">
 
 ### Birth Death Pairs
 |                          |                                               |
@@ -527,7 +527,7 @@ $$
 a < b < x < y
 $$
 
-<img src="transpositions_stats-abstract.assets/image-1a74867e9f22.png" width="1200">
+<img src="transpositions_stats-abstract.assets/image-bb3f4c1510ff.png" width="1200">
 
 ### Birth Death Pairs
 |                          |                                                                                                                                                   |
@@ -714,7 +714,7 @@ $$
 a < x < y < b
 $$
 
-<img src="transpositions_stats-abstract.assets/image-1dbca2611686.png" width="1200">
+<img src="transpositions_stats-abstract.assets/image-20d020ef3cf5.png" width="1200">
 
 ### Birth Death Pairs
 |                          |                                                                                      |
@@ -775,7 +775,7 @@ $$
 a < b < x < y
 $$
 
-<img src="transpositions_stats-abstract.assets/image-5180bd6a8bf3.png" width="1200">
+<img src="transpositions_stats-abstract.assets/image-feda4396abc4.png" width="1200">
 
 ### Birth Death Pairs
 |                          |                                                                                                                                                   |
@@ -844,7 +844,7 @@ $$
 a < b < x < y
 $$
 
-<img src="transpositions_stats-abstract.assets/image-e30d43078d34.png" width="1200">
+<img src="transpositions_stats-abstract.assets/image-cf5ece93b989.png" width="1200">
 
 ### Birth Death Pairs
 |                          |                                                                                                                                                                                         |
@@ -913,7 +913,7 @@ $$
 a < b < x < y
 $$
 
-<img src="transpositions_stats-abstract.assets/image-613d810dd73c.png" width="1200">
+<img src="transpositions_stats-abstract.assets/image-683df6dab7bb.png" width="1200">
 
 ### Birth Death Pairs
 |                          |                                                                                                                   |
@@ -924,9 +924,9 @@ $$
 ### Relations
 |                                | Algorithm 1                                                                                                                                                                    | Algorithm 2                                                                                                                                                                                                  |
 |:-------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Before the transposition (WC)  | $\{(21, 26), (23, 26), (25, 28), (30, 32), (21, 28), (23, 32), (26, 32), (23, 28), (22, 26), (27, 32), (24, 28), (23, 30), (21, 23)\}$                                         | $\{(20, 11), (16, 11), (16, 10), (11, 10), (20, 14), (17, 10), (14, 11), (20, 17), (19, 10), (19, 16), (20, 13), (18, 12), (20, 12), (16, 14), (20, 18), (13, 11), (18, 14)\}$                               |
+| Before the transposition (WC)  | $\{(21, 26), (23, 26), (25, 28), (30, 32), (21, 28), (23, 32), (26, 32), (23, 28), (22, 26), (27, 32), (24, 28), (23, 30), (21, 23)\}$                                         | $\{(20, 11), (16, 11), (16, 10), (11, 10), (14, 11), (17, 10), (20, 14), (20, 17), (19, 10), (19, 16), (20, 13), (16, 14), (18, 12), (20, 12), (20, 18), (13, 11), (18, 14)\}$                               |
 | Before the transposition (WOC) | $\{(21, 26), (23, 26), (25, 28), (30, 32), (21, 28), (15, 20), (23, 32), (26, 32), (15, 16), (23, 28), (22, 26), (27, 32), (24, 28), (15, 19), (15, 18), (23, 30), (21, 23)\}$ | $\{(20, 11), (20, 14), (20, 17), (13, 11), (16, 10), (20, 13), (11, 10), (16, 15), (18, 12), (18, 15), (20, 12), (20, 18), (14, 11), (17, 10), (19, 10), (19, 16), (16, 14), (16, 11), (18, 14)\}$           |
-| After the transposition (WC)   | $\{(21, 26), (23, 26), (25, 28), (30, 32), (21, 28), (23, 32), (26, 32), (23, 28), (22, 26), (27, 32), (24, 28), (23, 30), (21, 23)\}$                                         | $\{(20, 11), (15, 11), (11, 10), (15, 14), (17, 10), (20, 14), (20, 17), (18, 10), (19, 10), (20, 13), (18, 11), (15, 10), (18, 12), (20, 12), (20, 18), (13, 11), (14, 11)\}$                               |
+| After the transposition (WC)   | $\{(21, 26), (23, 26), (25, 28), (30, 32), (21, 28), (23, 32), (26, 32), (23, 28), (22, 26), (27, 32), (24, 28), (23, 30), (21, 23)\}$                                         | $\{(20, 11), (15, 11), (11, 10), (20, 14), (17, 10), (15, 14), (18, 10), (20, 17), (19, 10), (20, 13), (18, 11), (15, 10), (18, 12), (20, 12), (20, 18), (13, 11), (14, 11)\}$                               |
 | After the transposition (WOC)  | $\{(21, 26), (16, 20), (23, 26), (25, 28), (16, 19), (30, 32), (21, 28), (23, 32), (26, 32), (23, 28), (22, 26), (16, 15), (24, 28), (27, 32), (16, 18), (23, 30), (21, 23)\}$ | $\{(20, 11), (20, 14), (20, 17), (13, 11), (15, 11), (15, 14), (18, 10), (18, 16), (20, 13), (11, 10), (15, 10), (15, 16), (18, 12), (20, 12), (20, 18), (14, 11), (17, 10), (19, 10), (19, 16), (18, 11)\}$ |
 
 ### Successors and Predecessers
